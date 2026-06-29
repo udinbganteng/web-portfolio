@@ -1,0 +1,249 @@
+:root {
+    --bg: #E1DCC9;
+    --konten: #412D15;
+    --teks: #000000;
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+
+}
+
+body {
+    background-color: var(--bg);
+}
+
+/* == */
+
+.hilang {
+    display: none;
+}
+
+.padding-top-16 {
+    padding-top: 16px;
+}
+
+/* == */
+.main-wrapper {
+    margin-top: 96px;
+    width: 80%;
+    margin: 96px auto auto auto;
+    line-height: 1.5;
+    
+}
+
+nav {
+    position: sticky;
+    color: var(--bg);
+    background-color: var(--konten);
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 80%;
+    margin: 8px auto auto auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    border: 1px solid black;
+    border-radius: 24px;
+    backdrop-filter: blur(10px);
+}
+
+nav span {
+    color: #ffcc00;
+}
+
+.opsi button {
+    padding: 8px 16px;
+    border: none;
+    background-color: var(--konten);
+    color: #E1DCC9;
+    font-size: 18px;
+    font-weight: 550;
+    cursor: pointer;
+
+    border-radius: 8px;
+}
+
+.opsi button:hover {
+    transform: scale(1.1);
+}
+
+.opsi button:active {
+    background-color: #e1dcc924;
+    box-shadow: 0 0px 10px #e1dcc924;
+}
+
+.perkenalan h1 {
+    font-size: 38px;
+
+}
+
+.perkenalan button {
+    margin: 16px 0;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: none;
+    background-color: var(--konten);
+    color: var(--bg);
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.poto {
+    display: grid;
+    place-items: center;
+    margin-top: 32px;
+}
+
+.poto img {
+    width: 256px;
+    border-radius: 32px;
+
+}
+
+.keahlian h2 {
+    border-radius: 4px;
+    margin-top: 64px;
+    margin-bottom: 32px;
+    padding-left: 8px;
+    border-left: 8px solid #000000;
+    background: linear-gradient(90deg, #412d1549, #E1DCC9);
+}
+
+.keahlian h3 {
+    margin-bottom: 16px;
+}
+
+.koneksi h2 {
+    border-radius: 4px;
+    margin-top: 64px;
+    margin-bottom: 32px;
+    padding-left: 8px;
+    border-left: 8px solid #000000;
+    background: linear-gradient(90deg, #412d1549, #E1DCC9);
+
+}
+
+.svgkoneksi {
+    margin-top: 16px;
+    display: flex;
+    gap: 32px;
+}
+
+.svgkoneksi img {
+    cursor: pointer;
+    max-width: 64px;
+}
+
+.projek {
+    margin-top: 64px;
+
+}
+
+.projek h1 {
+    text-align: center;
+}
+
+.projek1 {
+    margin-top: 64px;
+}
+
+.projek1 img {
+    display: flex;
+    justify-content: center;
+    width: 320px;
+    /* margin: auto; */
+}
+
+/* Footer sementara, sekarang udah ngantuk. lanjut besok aja. */
+/* Reset & Base Style untuk demo */
+
+
+
+/* Style Utama Footer */
+.coffee-footer {
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #2B1B17;
+    /* Warna utama Hitam/Cokelat Espresso */
+    color: #D2B48C;
+    /* Warna teks Cream muda */
+    padding: 40px 20px 20px 20px;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    /* Biar responsif saat layar kecil */
+}
+
+.footer-section h3 {
+    color: #F5F5DC;
+    /* Warna heading lebih terang */
+    margin-bottom: 15px;
+    font-size: 18px;
+    border-bottom: 2px solid #4A3525;
+    /* Garis aksen cokelat */
+    padding-bottom: 8px;
+    display: inline-block;
+}
+
+.footer-section p {
+    line-height: 1.6;
+}
+
+/* Style untuk List Link */
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #D2B48C;
+    text-decoration: none;
+    transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+/* Efek Hover Keren */
+.footer-section ul li a:hover {
+    color: #F5F5DC;
+    padding-left: 8px;
+    /* Efek bergeser sedikit ke kanan */
+}
+
+/* Bagian Copyright */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #4A3525;
+    color: #8C7853;
+    /* Warna teks copywright agak redup */
+    font-size: 13px;
+}
+
+/* Responsive untuk HP */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+}
